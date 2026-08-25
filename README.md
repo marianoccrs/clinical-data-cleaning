@@ -7,7 +7,7 @@ inconsistências e geração de indicadores, com exportação para Excel.
 ## Contexto
 
 Este projeto simula uma base bruta de um estudo fictício de eficácia de
-hidratante facial — com os tipos de sujeira mais comuns em dados reais de
+hidratante facial com os tipos de sujeira mais comuns em dados reais de
 pesquisa: valores ausentes, formatos de data inconsistentes, categorias
 digitadas de formas diferentes, registros duplicados e outliers.
 
