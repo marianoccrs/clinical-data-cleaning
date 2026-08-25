@@ -1,4 +1,4 @@
-# Limpeza e Estruturação de Dados — Estudo Cosmético (simulado)
+# Limpeza e Estruturação de Dados | Estudo Cosmético (simulado)
 
 Projeto pessoal em Python para praticar as etapas centrais de tratamento
 de dados de um estudo clínico: limpeza, padronização, sinalização de
